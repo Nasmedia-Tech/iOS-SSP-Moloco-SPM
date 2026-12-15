@@ -27,8 +27,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdMixerMediationMolocoBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Moloco-SPM/releases/download/0.0.0/AdMixerMediationMoloco0.0.0.xcframework.zip",
-            checksum: "0000000000000000000000000000000000000000000000000000000000000000"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Moloco-SPM/releases/download/0.1.0/AdMixerMediationMoloco0.1.0.xcframework.zip",
+            checksum: "653f47196a2842763e2775b872907af9ed03438da5fd47eb324e08ff009caba6"
         ),
         .target(
             name: "iOS_SSP_Moloco_SPM",
